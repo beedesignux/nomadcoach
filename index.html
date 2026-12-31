@@ -1083,306 +1083,173 @@
       </div>
 
 
-      <!-- RIGHT SIDE / FORM -->
+    <form
+  class="assessment-form"
+  action="https://formspree.io/f/xwlkendp"
+  method="POST"
+>
+
+  <input
+    type="hidden"
+    name="subject"
+    value="New NomadCoach Coaching Enquiry"
+  >
+
+  <div class="form-group">
+
+    <label for="name">
+      Your name
+    </label>
+
+    <input
+      type="text"
+      id="name"
+      name="name"
+      autocomplete="name"
+      required
+    >
+
+  </div>
+
+  <div class="form-group">
+
+    <label for="email">
+      Email
+    </label>
+
+    <input
+      type="email"
+      id="email"
+      name="email"
+      autocomplete="email"
+      required
+    >
+
+  </div>
+
+  <div class="form-group">
+
+    <label for="coaching-type">
+      Which coaching service are you interested in?
+    </label>
+
+    <select
+      id="coaching-type"
+      name="coaching_type"
+      required
+    >
 
-      <div class="assessment-panel">
+      <option value="" disabled selected>
+        Select one
+      </option>
+
+      <option value="bespoke-training-plan">
+        Bespoke Training Plan
+      </option>
+
+      <option value="ongoing-online-coaching">
+        Ongoing Online Coaching
+      </option>
+
+      <option value="live-one-to-one">
+        Live 1-to-1 Coaching
+      </option>
+
+      <option value="digital-programmes">
+        Digital Training Programmes (Coming soon)
+      </option>
+
+      <option value="free-consultation">
+        Free 15-minute consultation
+      </option>
+
+      <option value="not-sure">
+        I'm not sure yet
+      </option>
+
+    </select>
+
+  </div>
+
+  <div class="form-group">
+
+    <label for="goal">
+      What would you like to achieve?
+    </label>
+
+    <textarea
+      id="goal"
+      name="main_goal"
+      rows="4"
+      placeholder="Tell me briefly about your training goals. Please do not include detailed medical records or sensitive health information at this stage."
+      required
+    ></textarea>
 
-        <form
-          class="assessment-form"
-          action="https://formspree.io/f/xwlkendp"
-          method="POST"
-        >
+  </div>
 
-          <input
-            type="hidden"
-            name="subject"
-            value="New NomadCoach Coaching Enquiry"
-          >
+  <div class="form-consent">
 
+    <input
+      type="checkbox"
+      id="privacy-consent"
+      name="privacy_consent"
+      value="yes"
+      required
+    >
 
-          <div class="form-group">
+    <label for="privacy-consent">
 
-            <label for="name">
-              Your name
-            </label>
+      I consent to NomadCoach using the information I submit,
+      including any health-related information I choose to provide,
+      to assess and respond to my coaching enquiry.
+      I have read the
 
-            <input
-              type="text"
-              id="name"
-              name="name"
-              autocomplete="name"
-              required
-            >
+      <a
+        href="/privacy.html"
+        target="_blank"
+        rel="noopener"
+      >
+        Privacy Policy
+      </a>.
 
-          </div>
+    </label>
 
+  </div>
 
-          <div class="form-group">
+  <div class="form-consent">
 
-            <label for="email">
-              Email
-            </label>
+    <input
+      type="checkbox"
+      id="scope-consent"
+      name="scope_consent"
+      value="yes"
+      required
+    >
 
-            <input
-              type="email"
-              id="email"
-              name="email"
-              autocomplete="email"
-              required
-            >
+    <label for="scope-consent">
 
-          </div>
+      I understand that NomadCoach provides fitness and
+      performance coaching and does not replace medical
+      diagnosis or treatment.
 
+    </label>
 
-          <div class="form-group">
+  </div>
 
-            <label for="coaching-type">
-              What would you like help with?
-            </label>
+  <button
+    class="form-submit"
+    type="submit"
+  >
+    Send my coaching enquiry
+  </button>
 
-            <select
-              id="coaching-type"
-              name="coaching_type"
-              required
-            >
+  <p class="form-note">
+    No pressure and no obligation. I'll review your enquiry
+    and get back to you to discuss the most appropriate
+    next step.
+  </p>
 
-              <option
-                value=""
-                disabled
-                selected
-              >
-                Select one
-              </option>
-
-              <option value="strength-capability">
-                Strength, movement & long-term capability
-              </option>
-
-              <option value="return-to-training">
-                Returning to training after injury
-              </option>
-
-              <option value="combat-performance">
-                Combat-sport / taekwondo performance
-              </option>
-
-              <option value="strength-power-assessment">
-                Strength / power / movement assessment
-              </option>
-
-              <option value="water-training">
-                Water-based training / conditioning
-              </option>
-
-              <option value="cycle-aware-training">
-                Cycle-aware training
-              </option>
-
-              <option value="general-fitness">
-                General fitness & conditioning
-              </option>
-
-              <option value="not-sure">
-                I'm not sure / I have a combination of goals
-              </option>
-
-            </select>
-
-          </div>
-
-
-          <div class="form-group">
-
-            <label for="goal">
-              What would you most like to be able to do better?
-            </label>
-
-            <textarea
-              id="goal"
-              name="main_goal"
-              rows="4"
-              placeholder="For example: get stronger, kick with more power, return confidently after knee rehab, improve conditioning, move more comfortably or stay strong as I get older..."
-              required
-            ></textarea>
-
-          </div>
-
-
-          <div class="form-group">
-
-            <label for="training">
-              What does your training look like at the moment?
-            </label>
-
-            <textarea
-              id="training"
-              name="current_training"
-              rows="4"
-              placeholder="What do you train, how often, and what experience do you already have?"
-            ></textarea>
-
-          </div>
-
-
-          <div class="form-group">
-
-            <label for="limitations">
-              Any injuries, pain or limitations I should know about?
-            </label>
-
-            <textarea
-              id="limitations"
-              name="injuries_or_limitations"
-              rows="4"
-              placeholder="Keep this brief. For example: previous ACL surgery, recurring hamstring issue, shoulder pain or currently returning to training after rehab..."
-            ></textarea>
-
-          </div>
-
-
-          <div class="form-group">
-
-            <label for="equipment">
-              Where do you normally train?
-            </label>
-
-            <select
-              id="equipment"
-              name="training_access"
-            >
-
-              <option
-                value=""
-                selected
-              >
-                Select one
-              </option>
-
-              <option value="full-gym">
-                Full gym
-              </option>
-
-              <option value="home-equipment">
-                Home with some equipment
-              </option>
-
-              <option value="minimal-equipment">
-                Minimal equipment
-              </option>
-
-              <option value="martial-arts-gym">
-                Martial arts / combat-sport gym
-              </option>
-
-              <option value="pool-water">
-                Pool / water-based training access
-              </option>
-
-              <option value="mixed">
-                A mixture
-              </option>
-
-            </select>
-
-          </div>
-
-
-          <div class="form-group">
-
-            <label for="challenge">
-              What is the biggest thing stopping you making progress right now?
-            </label>
-
-            <textarea
-              id="challenge"
-              name="biggest_challenge"
-              rows="4"
-              placeholder="For example: I don't know what to train, recurring injury, inconsistent progress, lack of strength, fatigue or confidence..."
-            ></textarea>
-
-          </div>
-
-
-          <div class="form-group">
-
-            <label for="message">
-              Anything else you would like me to know?
-            </label>
-
-            <textarea
-              id="message"
-              name="additional_information"
-              rows="4"
-            ></textarea>
-
-          </div>
-
-
-          <div class="form-consent">
-
-            <input
-              type="checkbox"
-              id="privacy-consent"
-              name="privacy_consent"
-              value="yes"
-              required
-            >
-
-            <label for="privacy-consent">
-
-              I consent to NomadCoach using the information I submit,
-              including any health-related information I choose to provide,
-              to assess and respond to my coaching enquiry. I have read the
-
-              <a
-                href="/privacy.html"
-                target="_blank"
-                rel="noopener"
-              >
-                Privacy Policy
-              </a>.
-
-            </label>
-
-          </div>
-
-
-          <div class="form-consent">
-
-            <input
-              type="checkbox"
-              id="scope-consent"
-              name="scope_consent"
-              value="yes"
-              required
-            >
-
-            <label for="scope-consent">
-
-              I understand that NomadCoach provides fitness and
-              performance coaching and does not replace medical
-              diagnosis or treatment.
-
-            </label>
-
-          </div>
-
-
-          <button
-            class="form-submit"
-            type="submit"
-          >
-            Send my coaching enquiry
-          </button>
-
-
-          <p class="form-note">
-            No pressure and no generic sales pitch. I will review what
-            you send and let you know whether I think I can help and
-            what the most appropriate next step would be.
-          </p>
-
-        </form>
+</form>
 
       </div>
 
